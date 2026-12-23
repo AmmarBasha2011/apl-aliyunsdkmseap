@@ -1,0 +1,20 @@
+{
+  "name": "aliyunsdkmseap",
+  "package": "aliyun-python-sdk-mseap",
+  "version": "1.0.0",
+  "title": "مكتبة aliyunsdkmseap للغة APL",
+  "description": "مكتبة aliyunsdkmseap للغة APL. كلمات عربية للغة APL تلف حزمة aliyunsdkmseap.",
+  "entry": "aliyunsdkmseap_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aliyun-python-sdk-mseap"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aliyunsdkmseap"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aliyunsdkmseap"
+}
